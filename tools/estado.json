@@ -45,27 +45,6 @@
       ]
     }
   },
-  "pistas": [
-    {
-      "fonte": "dr2",
-      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao/1326-2026-1198074218",
-      "resumo": "Unidade Local de Saúde do Oeste, EPE Celebração de contrato de trabalho em funções públicas por tempo indeterminado na categoria de farmacêutico assessor sénior, da carreira especial farmacêutica.",
-      "temas": [
-        "carreiras"
-      ],
-      "titulo": "Deliberação n.º 1326/2026 - Diário da República n.º 229/2026, Série II de 2026-11-25",
-      "vistaEm": "2026-11-25"
-    },
-    {
-      "fonte": "dr2",
-      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao/1338-2026-1200665228",
-      "resumo": "Unidade Local de Saúde do Oeste, EPE Celebração de contrato de trabalho em funções públicas por tempo indeterminado na categoria de farmacêutico assessor, da carreira especial farmacêutica.",
-      "temas": [
-        "carreiras"
-      ],
-      "titulo": "Deliberação n.º 1338/2026 - Diário da República n.º 230/2026, Série II de 2026-11-26",
-      "vistaEm": "2026-11-26"
-    }
-  ],
+  "pistas": [],
   "ultimaVerificacao": "2026-11-30T17:36+00:00"
 }
