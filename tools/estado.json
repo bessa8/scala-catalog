@@ -24,6 +24,8 @@
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1307-2026-1196862945": "2026-11-20",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1308-2026-1196862946": "2026-11-20",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1310-2026-1196862948": "2026-11-20",
+        "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1392-2026-1201987105": "2026-12-03",
+        "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1393-2026-1201987106": "2026-12-03",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1260-2026-1194527333": "2026-11-11",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1326-2026-1198074218": "2026-11-25",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1338-2026-1200665228": "2026-11-26",
@@ -46,6 +48,27 @@
       ]
     }
   },
-  "pistas": [],
-  "ultimaVerificacao": "2026-12-03T05:47+00:00"
+  "pistas": [
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1392-2026-1201987105",
+      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de ginecologia/obstetrícia, área hospitalar, da carreira especial médica.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Deliberação (extrato) n.º 1392/2026 - Diário da República n.º 234/2026, Série II de 2026-12-03",
+      "vistaEm": "2026-12-03"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1393-2026-1201987106",
+      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de medicina interna, área hospitalar, da carreira especial médica.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Deliberação (extrato) n.º 1393/2026 - Diário da República n.º 234/2026, Série II de 2026-12-03",
+      "vistaEm": "2026-12-03"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-03T20:55+00:00"
 }
