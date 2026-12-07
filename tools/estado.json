@@ -48,27 +48,6 @@
       ]
     }
   },
-  "pistas": [
-    {
-      "fonte": "dr2",
-      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1392-2026-1201987105",
-      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de ginecologia/obstetrícia, área hospitalar, da carreira especial médica.",
-      "temas": [
-        "carreiras"
-      ],
-      "titulo": "Deliberação (extrato) n.º 1392/2026 - Diário da República n.º 234/2026, Série II de 2026-12-03",
-      "vistaEm": "2026-12-03"
-    },
-    {
-      "fonte": "dr2",
-      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1393-2026-1201987106",
-      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de medicina interna, área hospitalar, da carreira especial médica.",
-      "temas": [
-        "carreiras"
-      ],
-      "titulo": "Deliberação (extrato) n.º 1393/2026 - Diário da República n.º 234/2026, Série II de 2026-12-03",
-      "vistaEm": "2026-12-03"
-    }
-  ],
+  "pistas": [],
   "ultimaVerificacao": "2026-12-07T17:43+00:00"
 }
