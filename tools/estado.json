@@ -1,9 +1,5 @@
 {
-  "falhas": {
-    "srap": [
-      "2026-12-09"
-    ]
-  },
+  "falhas": {},
   "fontes": {
     "at-circulares": {
       "ultimas": {
@@ -53,5 +49,5 @@
     }
   },
   "pistas": [],
-  "ultimaVerificacao": "2026-12-09T05:22+00:00"
+  "ultimaVerificacao": "2026-12-09T19:32+00:00"
 }
