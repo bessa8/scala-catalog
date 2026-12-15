@@ -29,9 +29,9 @@
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1326-2026-1198074218": "2026-11-25",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1338-2026-1200665228": "2026-11-26",
         "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13526-2026-1191166644": "2026-11-05",
-        "https://diariodarepublica.pt/dr/detalhe/despacho/12610-a-2026-1180906813": "2026-10-15",
         "https://diariodarepublica.pt/dr/detalhe/despacho/12977-2026-1184834653": "2026-10-23",
-        "https://diariodarepublica.pt/dr/detalhe/edito/462-2026-1188733027": "2026-10-30"
+        "https://diariodarepublica.pt/dr/detalhe/edito/462-2026-1188733027": "2026-10-30",
+        "https://diariodarepublica.pt/dr/detalhe/edito/513-2026-1204758401": "2026-12-15"
       }
     },
     "srap": {
@@ -45,6 +45,17 @@
       ]
     }
   },
-  "pistas": [],
-  "ultimaVerificacao": "2026-12-14T23:43+00:00"
+  "pistas": [
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/edito/513-2026-1204758401",
+      "resumo": "Finanças - Instituto de Proteção e Assistência na Doença, IP Anuncia requerimentos de pagamentos de créditos por falecimento de beneficiários.",
+      "temas": [
+        "contribuicoes"
+      ],
+      "titulo": "Édito n.º 513/2026 - Diário da República n.º 241/2026, Série II de 2026-12-15",
+      "vistaEm": "2026-12-15"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-15T15:18+00:00"
 }
