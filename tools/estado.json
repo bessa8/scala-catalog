@@ -25,6 +25,9 @@
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1310-2026-1196862948": "2026-11-20",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1392-2026-1201987105": "2026-12-03",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1393-2026-1201987106": "2026-12-03",
+        "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1439-2026-1205281326": "2026-12-17",
+        "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1440-2026-1205281327": "2026-12-17",
+        "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1441-2026-1205281328": "2026-12-17",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1260-2026-1194527333": "2026-11-11",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1326-2026-1198074218": "2026-11-25",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1338-2026-1200665228": "2026-11-26",
@@ -55,7 +58,37 @@
       ],
       "titulo": "Édito n.º 513/2026 - Diário da República n.º 241/2026, Série II de 2026-12-15",
       "vistaEm": "2026-12-15"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1439-2026-1205281326",
+      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de medicina geral e familiar, área de cuidados de saúde primários, da carreira especial médica.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Deliberação (extrato) n.º 1439/2026 - Diário da República n.º 243/2026, Série II de 2026-12-17",
+      "vistaEm": "2026-12-17"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1440-2026-1205281327",
+      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de gastrenterologia, área hospitalar, da carreira especial médica.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Deliberação (extrato) n.º 1440/2026 - Diário da República n.º 243/2026, Série II de 2026-12-17",
+      "vistaEm": "2026-12-17"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1441-2026-1205281328",
+      "resumo": "Unidade Local de Saúde do Oeste, EPE Promoção à categoria de assistente graduado sénior de saúde pública, da carreira especial médica.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Deliberação (extrato) n.º 1441/2026 - Diário da República n.º 243/2026, Série II de 2026-12-17",
+      "vistaEm": "2026-12-17"
     }
   ],
-  "ultimaVerificacao": "2026-12-17T01:43+00:00"
+  "ultimaVerificacao": "2026-12-17T11:59+00:00"
 }
