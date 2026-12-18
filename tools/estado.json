@@ -12,6 +12,7 @@
     },
     "dr2": {
       "vistos": {
+        "https://diariodarepublica.pt/dr/detalhe/acordao-extrato/947-2026-1206157049": "2026-12-18",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/25613-2026-1182897147": "2026-10-20",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/26211-2026-1186939174": "2026-10-30",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/26792-2026-1192129317": "2026-11-07",
@@ -34,7 +35,8 @@
         "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13526-2026-1191166644": "2026-11-05",
         "https://diariodarepublica.pt/dr/detalhe/despacho/12977-2026-1184834653": "2026-10-23",
         "https://diariodarepublica.pt/dr/detalhe/edito/462-2026-1188733027": "2026-10-30",
-        "https://diariodarepublica.pt/dr/detalhe/edito/513-2026-1204758401": "2026-12-15"
+        "https://diariodarepublica.pt/dr/detalhe/edito/513-2026-1204758401": "2026-12-15",
+        "https://diariodarepublica.pt/dr/detalhe/listagem/1-2026-1206191789": "2026-12-18"
       }
     },
     "srap": {
@@ -88,7 +90,27 @@
       ],
       "titulo": "Deliberação (extrato) n.º 1441/2026 - Diário da República n.º 243/2026, Série II de 2026-12-17",
       "vistaEm": "2026-12-17"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/acordao-extrato/947-2026-1206157049",
+      "resumo": "Tribunal Constitucional Julga inconstitucional a norma extraída da interpretação conjugada do artigo 82.º, n.º 2, da Lei n.º 98/2009, de 4 de setembro, e do artigo 1.º, n.º 1, alínea c), subalínea i), do Decreto-Lei n.º 142/99, de 30 de abril, na sua redação atual, por impedir a atualização do valor da pensão devida aos sinistrados afetados de uma incapacidade permanente inferior a 30% e que tiveram direito a uma pensão inferior ao sêxtuplo da retribuição mínima mensal garantida, obrigatoriamente remível nos termos do artigo 75.º, n.º 1, da citada Lei n.º 98/2009, quando, requerida a revisão, se reconheça o agravamento da incapacidade inicial e a mesma seja fixada em percentagem inferior a 30% e a nova pensão seja obrigatoriamente remível.",
+      "temas": [
+        "smn"
+      ],
+      "titulo": "Acórdão (extrato) n.º 947/2026 - Diário da República n.º 244/2026, Série II de 2026-12-18",
+      "vistaEm": "2026-12-18"
+    },
+    {
+      "fonte": "dr2",
+      "link": "https://diariodarepublica.pt/dr/detalhe/listagem/1-2026-1206191789",
+      "resumo": "Região Autónoma dos Açores - Secretaria Regional do Ambiente e Ação Climática - Serviço Regional de Proteção Civil e Bombeiros dos Açores Homologação da lista unitária de ordenação final do procedimento concursal comum para recrutamento de quatro enfermeiros da carreira especial de enfermagem.",
+      "temas": [
+        "carreiras"
+      ],
+      "titulo": "Listagem n.º 1/2026/A - Diário da República n.º 244/2026, Série II de 2026-12-18",
+      "vistaEm": "2026-12-18"
     }
   ],
-  "ultimaVerificacao": "2026-12-18T00:17+00:00"
+  "ultimaVerificacao": "2026-12-18T11:41+00:00"
 }
