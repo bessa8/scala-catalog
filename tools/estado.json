@@ -8,7 +8,9 @@
       }
     },
     "dr1": {
-      "vistos": {}
+      "vistos": {
+        "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085": "2026-12-21"
+      }
     },
     "dr2": {
       "vistos": {
@@ -109,7 +111,17 @@
       ],
       "titulo": "Listagem n.º 1/2026/A - Diário da República n.º 244/2026, Série II de 2026-12-18",
       "vistaEm": "2026-12-18"
+    },
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085",
+      "resumo": "Supremo Tribunal Administrativo Uniformiza a Jurisprudência nos seguintes termos: Perante atos tributários de liquidação por retenção na fonte a título definitivo feitos pelo substituto, que violem o Direito da União Europeia, esse vício não pode ser considerado um «erro imputável aos serviços», nos termos do artigo 78.º, n.º 1, da LGT, para efeitos de determinação do prazo para solicitar a revisão oficiosa desses atos.",
+      "temas": [
+        "irs"
+      ],
+      "titulo": "Acórdão do Supremo Tribunal Administrativo n.º 24/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21",
+      "vistaEm": "2026-12-21"
     }
   ],
-  "ultimaVerificacao": "2026-12-21T00:16+00:00"
+  "ultimaVerificacao": "2026-12-21T13:41+00:00"
 }
