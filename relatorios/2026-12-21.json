@@ -1,0 +1,14 @@
+{
+  "issue": 16,
+  "publicado": [],
+  "precisaDeTi": [],
+  "semAlteracoes": [
+    {"pista": "Édito n.º 513/2026 (DR II, 2026-12-15), IPAP: requerimentos de pagamento de créditos por falecimento de beneficiários", "motivo": "anúncio de procedimento de pagamento; não altera taxas contributivas nem a tax/contributions"},
+    {"pista": "Deliberação (extrato) n.º 1439/2026 (DR II, 2026-12-17), ULS do Oeste: promoção a assistente graduado sénior de medicina geral e familiar", "motivo": "promoção individual de carreira; não altera tabelas"},
+    {"pista": "Deliberação (extrato) n.º 1440/2026 (DR II, 2026-12-17), ULS do Oeste: promoção a assistente graduado sénior de gastrenterologia", "motivo": "promoção individual de carreira; não altera tabelas"},
+    {"pista": "Deliberação (extrato) n.º 1441/2026 (DR II, 2026-12-17), ULS do Oeste: promoção a assistente graduado sénior de saúde pública", "motivo": "promoção individual de carreira; não altera tabelas"},
+    {"pista": "Acórdão (extrato) n.º 947/2026 do Tribunal Constitucional (DR II, 2026-12-18): atualização de pensões de sinistrados com IPP inferior a 30%", "motivo": "decisão sobre pensões por acidente de trabalho; não altera o valor da RMMG (tables/smn) nem outras tabelas"},
+    {"pista": "Listagem n.º 1/2026/A (DR II, 2026-12-18), Açores: lista de ordenação final de concurso para quatro enfermeiros", "motivo": "ato de procedimento concursal regional; não altera tabelas"},
+    {"pista": "Acórdão do STA n.º 24/2026 (DR I, 2026-12-21): revisão oficiosa de atos de retenção na fonte violadores do direito da UE", "motivo": "uniformização de jurisprudência sobre prazos de revisão; não altera tax/irs-*"}
+  ]
+}
