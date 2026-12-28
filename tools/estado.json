@@ -9,7 +9,8 @@
     },
     "dr1": {
       "vistos": {
-        "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085": "2026-12-21"
+        "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085": "2026-12-21",
+        "https://diariodarepublica.pt/dr/detalhe/portaria/589-2026-1207374462": "2026-12-28"
       }
     },
     "dr2": {
@@ -50,6 +51,17 @@
       ]
     }
   },
-  "pistas": [],
-  "ultimaVerificacao": "2026-12-28T00:44+00:00"
+  "pistas": [
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/portaria/589-2026-1207374462",
+      "resumo": "Finanças Regula a transferência do Ministério das Finanças para a ADSE, I. P., das verbas relativas aos beneficiários titulares aposentados isentos de contribuição.",
+      "temas": [
+        "contribuicoes"
+      ],
+      "titulo": "Portaria n.º 589/2026/1 - Diário da República n.º 249/2026, Série I de 2026-12-28",
+      "vistaEm": "2026-12-28"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-28T14:58+00:00"
 }
