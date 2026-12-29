@@ -10,7 +10,8 @@
     "dr1": {
       "vistos": {
         "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085": "2026-12-21",
-        "https://diariodarepublica.pt/dr/detalhe/portaria/589-2026-1207374462": "2026-12-28"
+        "https://diariodarepublica.pt/dr/detalhe/portaria/589-2026-1207374462": "2026-12-28",
+        "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/272-2026-1208027308": "2026-12-29"
       }
     },
     "dr2": {
@@ -51,6 +52,17 @@
       ]
     }
   },
-  "pistas": [],
-  "ultimaVerificacao": "2026-12-29T03:30+00:00"
+  "pistas": [
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/272-2026-1208027308",
+      "resumo": "Presidência do Conselho de Ministros Designa os membros do conselho diretivo do Instituto de Proteção e Assistência na Doença, I. P.",
+      "temas": [
+        "contribuicoes"
+      ],
+      "titulo": "Resolução do Conselho de Ministros n.º 272/2026 - Diário da República n.º 250/2026, Série I de 2026-12-29",
+      "vistaEm": "2026-12-29"
+    }
+  ],
+  "ultimaVerificacao": "2026-12-29T14:06+00:00"
 }
