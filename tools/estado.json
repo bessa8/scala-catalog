@@ -17,7 +17,6 @@
     "dr2": {
       "vistos": {
         "https://diariodarepublica.pt/dr/detalhe/acordao-extrato/947-2026-1206157049": "2026-12-18",
-        "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/26211-2026-1186939174": "2026-10-30",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/26792-2026-1192129317": "2026-11-07",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/26868-2026-1192709931": "2026-11-10",
         "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/27143-2026-1194586719": "2026-11-13",
@@ -36,7 +35,6 @@
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1326-2026-1198074218": "2026-11-25",
         "https://diariodarepublica.pt/dr/detalhe/deliberacao/1338-2026-1200665228": "2026-11-26",
         "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13526-2026-1191166644": "2026-11-05",
-        "https://diariodarepublica.pt/dr/detalhe/edito/462-2026-1188733027": "2026-10-30",
         "https://diariodarepublica.pt/dr/detalhe/edito/513-2026-1204758401": "2026-12-15",
         "https://diariodarepublica.pt/dr/detalhe/listagem/1-2026-1206191789": "2026-12-18"
       }
@@ -64,5 +62,5 @@
       "vistaEm": "2026-12-29"
     }
   ],
-  "ultimaVerificacao": "2026-12-29T14:06+00:00"
+  "ultimaVerificacao": "2026-12-30T01:47+00:00"
 }
