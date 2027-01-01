@@ -10,7 +10,10 @@
     "dr1": {
       "vistos": {
         "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085": "2026-12-21",
+        "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-a-2026-1208661858": "2027-01-01",
+        "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859": "2027-01-01",
         "https://diariodarepublica.pt/dr/detalhe/portaria/589-2026-1207374462": "2026-12-28",
+        "https://diariodarepublica.pt/dr/detalhe/portaria/620-e-2026-1208661864": "2027-01-01",
         "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/272-2026-1208027308": "2026-12-29"
       }
     },
@@ -60,7 +63,37 @@
       ],
       "titulo": "Resolução do Conselho de Ministros n.º 272/2026 - Diário da República n.º 250/2026, Série I de 2026-12-29",
       "vistaEm": "2026-12-29"
+    },
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-a-2026-1208661858",
+      "resumo": "Presidência do Conselho de Ministros Atualiza a base remuneratória da Administração Pública, os montantes pecuniários dos níveis remuneratórios da tabela remuneratória única, as remunerações base e determinados suplementos remuneratórios, bem como os montantes das ajudas de custo e dos subsídios de transporte dos trabalhadores da Administração Pública.",
+      "temas": [
+        "tru"
+      ],
+      "titulo": "Decreto-Lei n.º 236-A/2026 - Diário da República n.º 252/2026, Suplemento, Série I de 2026-12-31",
+      "vistaEm": "2027-01-01"
+    },
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859",
+      "resumo": "Presidência do Conselho de Ministros Atualiza o valor da retribuição mínima mensal garantida para 2027 e estabelece um regime excecional de atualização extraordinária do preço de determinados contratos de aquisição de serviços com duração plurianual.",
+      "temas": [
+        "smn"
+      ],
+      "titulo": "Decreto-Lei n.º 236-B/2026 - Diário da República n.º 252/2026, Suplemento, Série I de 2026-12-31",
+      "vistaEm": "2027-01-01"
+    },
+    {
+      "fonte": "dr1",
+      "link": "https://diariodarepublica.pt/dr/detalhe/portaria/620-e-2026-1208661864",
+      "resumo": "Finanças e Trabalho, Solidariedade e Segurança Social Procede à atualização anual do valor do indexante dos apoios sociais (IAS), para o ano de 2027.",
+      "temas": [
+        "ias-jovem"
+      ],
+      "titulo": "Portaria n.º 620-E/2026/1 - Diário da República n.º 252/2026, Suplemento, Série I de 2026-12-31",
+      "vistaEm": "2027-01-01"
     }
   ],
-  "ultimaVerificacao": "2026-12-31T13:35+00:00"
+  "ultimaVerificacao": "2027-01-01T01:48+00:00"
 }
